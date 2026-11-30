@@ -96,7 +96,7 @@ function showDetail(u) {
     <p class="loc">${loc}</p>
     <div class="badges">${badges}</div>
     <div class="detail-body">
-      <p><strong>Approx. beds:</strong> ${u.beds}</p>
+      ${typeof u.beds === "number" ? `<p><strong>Approx. beds:</strong> ${u.beds}</p>` : ""}
       <p><strong>Unit contact:</strong> <span class="placeholder">${u.phone}</span></p>
       <p><strong>Email:</strong> <span class="placeholder">${u.email}</span></p>
       ${u.website ? `<p><a href="${u.website}" target="_blank" rel="noopener">Visit hospital website</a></p>` : ""}
