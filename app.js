@@ -250,7 +250,8 @@ Object.keys(TYPE_DEFS).forEach((t) => {
 
 // ---------- Kick off ----------
 renderAllMarkers();
-map.fitBounds([
-  [44, -134],
-  [60, -52],
-], { padding: [40, 40] });
+// Fit to the actual pins (so the northern territories show) and pin the
+// view to Canada so the map can't wander into the US / off-shore.
+const pts = ICU_UNITS.map((u) => [u.lat, u.lng]);
+map.fitBounds(pts.length ? L.latLngBounds(pts) : [[44, -125], [62, -65]], { padding: [40, 40] });
+map.setMaxBounds([[41.2, -142], [83.5, -50]]);
