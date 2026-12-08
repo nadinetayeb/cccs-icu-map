@@ -147,7 +147,7 @@ const ICU_UNITS = [
     province: "Ontario",
     provinceCode: "ON",
     lat: 45.39302, lng: -75.72068,
-    types: ["neuro", "trauma", "cardiac"],
+    types: ["medsurg", "neuro", "trauma", "cardiac"],
     beds: 30,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
