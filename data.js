@@ -234,6 +234,22 @@ const ICU_UNITS = [
     notes: "Provincial trauma & quaternary referral centre.",
   },
   {
+    id: "vancouver-general-csicu",
+    name: "Vancouver General Hospital CSICU (Cardiac Surgery ICU)",
+    hospital: "Vancouver General Hospital",
+    city: "Vancouver",
+    province: "British Columbia",
+    provinceCode: "BC",
+    lat: 49.26184, lng: -123.12267,
+    types: ["cardiac"],
+    beds: null,
+    phone: "PLACEHOLDER",
+    email: "PLACEHOLDER",
+    website: "http://www.vch.ca",
+    notes: "Dedicated cardiac surgery intensive care unit (CSICU) at Vancouver General Hospital.",
+  },
+
+  {
     id: "st-pauls",
     name: "St. Paul's Hospital ICU",
     hospital: "Providence Health Care",
