@@ -287,7 +287,7 @@ const ICU_UNITS = [
     province: "British Columbia",
     provinceCode: "BC",
     lat: 49.87405, lng: -119.49327,
-    types: ["medsurg"],
+    types: ["medsurg", "cardiac"],
     beds: 16,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
