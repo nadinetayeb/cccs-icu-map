@@ -304,7 +304,7 @@ const ICU_UNITS = [
     province: "Alberta",
     provinceCode: "AB",
     lat: 51.06516, lng: -114.13494,
-    types: ["trauma", "neuro", "medsurg"],
+    types: ["medsurg", "cardiac", "trauma"],
     beds: 36,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
