@@ -164,7 +164,7 @@ const ICU_UNITS = [
     province: "Québec",
     provinceCode: "QC",
     lat: 45.51163, lng: -73.55678,
-    types: ["medsurg", "neuro"],
+    types: ["medsurg", "neuro", "cardiac"],
     beds: 44,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
