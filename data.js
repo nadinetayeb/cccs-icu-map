@@ -394,19 +394,36 @@ const ICU_UNITS = [
   // ---------------- NOVA SCOTIA ----------------
   {
     id: "qe2-halifax",
-    name: "QEII Health Sciences Centre ICU",
-    hospital: "Nova Scotia Health Authority",
+    name: "QEII Health Sciences Centre — Victoria General ICU (Medical/Surgical)",
+    hospital: "QEII Health Sciences Centre",
     city: "Halifax",
     province: "Nova Scotia",
     provinceCode: "NS",
     lat: 44.63852, lng: -63.58024,
-    types: ["medsurg", "neuro", "cardiac"],
-    beds: 30,
+    types: ["medsurg"],
+    beds: null,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
     website: "https://www.nshealth.ca",
-    notes: "Maritime quaternary referral centre.",
+    notes: "Medical/Surgical ICU at the Victoria General site (South Park St).",
   },
+
+  {
+    id: "qe2-halifax-infirmary",
+    name: "QEII Health Sciences Centre — Halifax Infirmary ICU (Medical/Surgical/Neuro)",
+    hospital: "QEII Health Sciences Centre",
+    city: "Halifax",
+    province: "Nova Scotia",
+    provinceCode: "NS",
+    lat: 44.64548, lng: -63.58716,
+    types: ["medsurg", "neuro"],
+    beds: null,
+    phone: "PLACEHOLDER",
+    email: "PLACEHOLDER",
+    website: "https://www.nshealth.ca",
+    notes: "Medical/Surgical/Neuro ICU at the Halifax Infirmary site (Summer St).",
+  },
+
 
   // ---------------- NEW BRUNSWICK ----------------
   {
