@@ -48,15 +48,6 @@ header {
 .legend-item { display: flex; align-items: center; gap: 7px; margin: 2px 0; }
 .legend-item .dot { width: 11px; height: 11px; border-radius: 50%; border: 2px solid #fff; }
 
-/* ---------- Northern territories note ---------- */
-.north-note {
-  padding: 6px 16px;
-  font-size: 0.8rem;
-  color: var(--dim);
-  background: #fff;
-  border-top: 1px dashed var(--line);
-}
-
 /* ---------- Toolbar ---------- */
 .toolbar {
   display: flex;
