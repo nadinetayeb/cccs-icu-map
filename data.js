@@ -466,7 +466,7 @@ const ICU_UNITS = [
     province: "Newfoundland and Labrador",
     provinceCode: "NL",
     lat: 47.57182, lng: -52.74191,
-    types: ["medsurg", "neuro", "cardiac"],
+    types: ["medsurg", "cardiac"],
     beds: 22,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
