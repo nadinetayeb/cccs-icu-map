@@ -449,7 +449,7 @@ const ICU_UNITS = [
     province: "New Brunswick",
     provinceCode: "NB",
     lat: 46.09827, lng: -64.78742,
-    types: ["medsurg"],
+    types: ["medsurg", "cardiac"],
     beds: 16,
     phone: "PLACEHOLDER",
     email: "PLACEHOLDER",
